@@ -1,0 +1,12 @@
+{
+  "name": "oracle-database-security-research-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eight-slide academic presentation built with PptxGenJS",
+  "scripts": {
+    "build": "node src/generate.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
